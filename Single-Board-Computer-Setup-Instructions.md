@@ -13,9 +13,12 @@ Show picture of top and bottom of board and factory set jumpers
 
 # Initial Start-up
 
+# Installing into the case
+## connecting COM2
+## connecting GPIO to COM3
 
 # Booting to Debian
-
+configure jumper
 
 # Debian Configuration
 ## Ethernet configuration
